@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog-App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heading">
+        <h1>Blog-App</h1>
+    <a href="/blogs/new">Create new Blog</a>
+    </div>
+    <% for(let blog of blogs){ %>
+       <div class="blog-post">
+            <h2 class="title"> <b>Title: </b> <%= blog.title %> </h2>
+            <h3 class="content"><b>Content: </b> <%= blog.content %> </h3>
+            <h3 class="author"><b>Author: </b> <%= blog.author %> </h3>
+            <p class="createdAt"><b>Created At: </b> <%=  blog.createdAt.toDateString() %> at <%= blog.createdAt.toLocaleTimeString() %> </p>
+            <div class="btns">
+                <form action="/blogs/<%=blog._id %>/edit" method="GET">
+                    <button class="editBtn" type="submit">Edit</button>
+                </form>
+                <form action="/blogs/<%= blog._id %>/view" method="GET">
+                    <button type="submit" class="viewBtn">View </button>
+                </form>
+                <form action="/show/<%= blog._id %>?_method=DELETE" method="POST">
+                    <button class="deleteBtn" type="submit">Delete</button>
+                </form>
+            </div>
+            
+          
+        </div>
+    <% } %>
+</body>
+</html>

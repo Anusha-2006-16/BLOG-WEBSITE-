@@ -1,0 +1,109 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Page title */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Grid container for blog posts */
+.blog-post {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+/* Hover effect */
+.blog-post:hover {
+    transform: scale(1.02);
+}
+
+/* Title styling */
+.blog-post .title {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* Content styling */
+.blog-post .content {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Author styling */
+.blog-post .author {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+/* CreatedAt styling */
+.blog-post .createdAt {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* Grid layout */
+body {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.heading a{
+    font-size: 23px;
+}
+.btns{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.btns   .editBtn{
+background-color: rgb(11, 145, 11);
+color:whitesmoke;
+border: none;
+border-radius: 10px;
+padding: 3px;
+outline: none;
+cursor: pointer;
+height: 30px;
+width: 70px;
+font-size: 20px;
+}
+.btns .deleteBtn{
+    background-color: rgb(128, 8, 72);
+    color:whitesmoke;
+    border: none;
+border-radius: 10px;
+padding: 3px;
+outline: none;
+cursor: pointer;
+height: 30px;
+width: 70px;
+font-size: 20px;
+}
+.viewBtn{
+     background-color: rgb(68, 56, 244);
+    color:whitesmoke;
+    border: none;
+border-radius: 10px;
+padding: 3px;
+outline: none;
+cursor: pointer;
+height: 30px;
+width: 70px;
+font-size: 20px;
+}
